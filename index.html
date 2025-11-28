@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Animal Charity Organization</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- HEADER -->
+    <header>
+        <nav>
+            <h1 class="logo">Animal Care Foundation</h1>
+            <ul>
+                <li><a href="#mission">Mission</a></li>
+                <li><a href="#programs">Programs</a></li>
+                <li><a href="#donate">Donate</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <!-- HERO SECTION -->
+    <section class="hero">
+        <h2>Helping Animals. Saving Lives.</h2>
+        <p>Together we can create a safe world for all animals.</p>
+        <a href="#donate" class="hero-btn">Support Us</a>
+    </section>
+
+    <!-- MISSION SECTION -->
+    <section id="mission" class="section">
+        <h2>Our Mission</h2>
+        <p>
+            The Animal Care Foundation is dedicated to rescuing, rehabilitating, and protecting 
+            animals in need. We work tirelessly to prevent cruelty, provide veterinary care, 
+            and promote adoption and education throughout our communities.
+        </p>
+    </section>
+
+    <!-- PROGRAMS SECTION -->
+    <section id="programs" class="section programs">
+        <h2>Our Programs</h2>
+
+        <div class="card-container">
+            <div class="card">
+                <img src="https://placekitten.com/400/250" alt="Rescue Program">
+                <h3>Animal Rescue</h3>
+                <p>We rescue abandoned and mistreated animals and provide immediate care.</p>
+            </div>
+
+            <div class="card">
+                <img src="https://placedog.net/400/250" alt="Rehabilitation Program">
+                <h3>Rehabilitation</h3>
+                <p>Our team offers medical treatment, shelter, and emotional support.</p>
+            </div>
+
+            <div class="card">
+                <img src="https://placekitten.com/410/250" alt="Adoption Program">
+                <h3>Adoption Services</h3>
+                <p>We help animals find loving families and forever homes.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- DONATION SECTION -->
+    <section id="donate" class="section donate">
+        <h2>Make a Donation</h2>
+        <p>Your contribution helps save lives and support our mission.</p>
+
+        <form id="donationForm">
+            <input type="number" id="amount" placeholder="Enter amount (USD)" required>
+            <button type="submit">Donate Now</button>
+        </form>
+
+        <p id="donationMessage"></p>
+    </section>
+
+    <!-- FOOTER -->
+    <footer>
+        <p>&copy; 2025 Animal Care Foundation | All Rights Reserved</p>
+    </footer>
+
+<script src="script.js"></script>
+</body>
+</html>

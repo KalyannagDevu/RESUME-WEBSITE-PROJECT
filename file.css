@@ -1,0 +1,153 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+body {
+    background: #f8f8f8;
+}
+
+/* NAVIGATION */
+header {
+    background: #2a7a4b;
+    padding: 15px 20px;
+}
+
+nav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+nav ul {
+    list-style: none;
+    display: flex;
+}
+
+nav ul li {
+    margin-left: 20px;
+}
+
+nav ul li a {
+    color: white;
+    text-decoration: none;
+    font-size: 16px;
+}
+
+.logo {
+    color: white;
+    font-size: 22px;
+    font-weight: bold;
+}
+
+/* HERO SECTION */
+.hero {
+    background: url('https://images.unsplash.com/photo-1558944351-cb322cc248b2') center/cover no-repeat;
+    text-align: center;
+    padding: 120px 20px;
+    color: white;
+}
+
+.hero h2 {
+    font-size: 40px;
+}
+
+.hero p {
+    margin: 10px 0 20px;
+    font-size: 18px;
+}
+
+.hero-btn {
+    background: #2a7a4b;
+    color: white;
+    padding: 12px 25px;
+    border-radius: 5px;
+    text-decoration: none;
+    font-size: 18px;
+}
+
+/* SECTIONS */
+.section {
+    padding: 60px 20px;
+    text-align: center;
+}
+
+.section h2 {
+    font-size: 32px;
+    margin-bottom: 20px;
+}
+
+/* PROGRAM CARDS */
+.card-container {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 25px;
+}
+
+.card {
+    background: white;
+    width: 300px;
+    border-radius: 8px;
+    box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+    overflow: hidden;
+}
+
+.card img {
+    width: 100%;
+    height: 180px;
+    object-fit: cover;
+}
+
+.card h3 {
+    padding: 15px;
+    font-size: 22px;
+}
+
+.card p {
+    padding: 0 15px 20px;
+    color: #555;
+}
+
+/* DONATION FORM */
+.donate form {
+    margin-top: 20px;
+}
+
+#amount {
+    padding: 12px;
+    width: 250px;
+    border: 1px solid #aaa;
+    border-radius: 5px;
+}
+
+button {
+    padding: 12px 20px;
+    margin-left: 10px;
+    background: #2a7a4b;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+button:hover {
+    background: #22653c;
+}
+
+#donationMessage {
+    margin-top: 15px;
+    font-size: 18px;
+    color: #2a7a4b;
+}
+
+/* FOOTER */
+footer {
+    background: #2a7a4b;
+    text-align: center;
+    padding: 15px;
+    color: white;
+    margin-top: 40px;
+}
